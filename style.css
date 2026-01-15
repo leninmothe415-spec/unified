@@ -79,7 +79,7 @@ nav a {
 .hero {
     margin-left: 280px;
     width: calc(100% - 280px);
-    background: url("../tut0/assets/office\ img2.png") no-repeat center;
+    background: url("./imgs/office\ img2.png") no-repeat center;
     opacity: 0.8;
     background-size: cover;
     position: relative;
